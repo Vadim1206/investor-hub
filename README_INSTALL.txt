@@ -26,10 +26,18 @@ KEEP THESE TOGETHER IN THE REPOSITORY ROOT
 - index.html
 - manifest.webmanifest
 - service-worker.js
-- icons/ (containing icon-192.png and icon-512.png)
+- icon-192.png (in repository root)
+- icon-512.png (in repository root)
 
 IMPORTANT
 - News and charts need internet access and can still be unavailable if GDELT or TradingView is blocked by the network or temporarily down.
 - If the GDELT JSONP request is blocked, the app tries GDELT's own HTML list inside the news panel; if that is blocked too, use the direct-open link shown.
 - Built-in learning lessons and local portfolio data remain stored in the browser on each device. The app does not sync data automatically between phone and computer. Export/import a backup to transfer it.
 - Some Android browsers install only a home-screen shortcut. For a full Android app-style installation, use Chrome on a device with Google Play Services or Samsung Internet on a Samsung phone.
+
+
+IMPORTANT ICON PATH CORRECTION v8
+Your existing GitHub repository currently has icon-192.png and icon-512.png directly in its main/root folder, not inside an icons/ folder. This v8 package has been corrected to use those root-level paths. Keep both PNG files beside index.html, manifest.webmanifest and service-worker.js. Do not create an icons folder for these two images.
+
+
+V8 ICON LAYOUT: Your GitHub repository currently stores icon-192.png and icon-512.png directly in the repository root. This package uses that same layout. Keep both PNG files beside index.html, manifest.webmanifest and service-worker.js. Do not put them inside an icons/ folder.

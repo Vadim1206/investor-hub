@@ -11,13 +11,13 @@
   "orientation": "any",
   "icons": [
     {
-      "src": "/investor-hub/icons/icon-192.png",
+      "src": "/investor-hub/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/investor-hub/icons/icon-512.png",
+      "src": "/investor-hub/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"

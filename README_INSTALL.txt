@@ -1,23 +1,35 @@
-Investor Hub — Gilt chart fix (v3)
+INVESTOR HUB — v7 CONNECTION + ANDROID INSTALL FIX
 
-This package fixes the gilt chart embed by switching to TradingView's standard www.tradingview.com widget URL and a 1D interval. It also adds a direct link to TradingView's full UK yield-curve page, which compares yields across maturities, and a link to the UK gilt market list.
+This is a replacement package for the existing GitHub Pages project site:
+https://vadim1206.github.io/investor-hub/
 
-To update:
-1. Extract this ZIP.
-2. Upload/replace all package files in the root of your existing GitHub Pages repository. Keep index.html, manifest.webmanifest, service-worker.js and icons/ together.
-3. Wait for GitHub Pages to publish.
-4. Close and reopen the installed app, then refresh. The service worker cache is now v3.
-5. If the embedded chart still appears blank, use the direct TradingView link on the UK Economy page. Browser privacy extensions or network restrictions can block third-party embeds.
+WHAT HAS CHANGED
+1. News and learning article searches now use GDELT's documented JSONP response format instead of browser fetch. If the compact feed cannot connect, the app automatically tries GDELT's embeddable HTML article list and provides a direct-open link.
+2. Market charts now use TradingView's documented Advanced Chart widget embed script rather than the older /widgetembed/ URL.
+3. Android installation has been improved:
+   - Install Investor Hub button is always visible.
+   - If Chrome provides its install prompt, the button opens it.
+   - If not, the button gives device-specific manual installation instructions.
+   - The manifest uses explicit /investor-hub/ paths, a stable app id and the app icons.
+   - The service worker registers with the exact GitHub Pages project scope.
+4. Service worker cache is v7. It updates app navigation from the network when online and keeps a cached app available offline.
 
-The individual charts show a maturity's yield history. The full yield curve compares different maturities at a point in time. TradingView's UK yield curve page: https://www.tradingview.com/markets/bonds/yield-curve-united-kingdom/
-Official Bank of England yield curve data: https://www.bankofengland.co.uk/statistics/yield-curves
+HOW TO UPDATE
+1. Download and extract this ZIP.
+2. In the existing GitHub repository, upload all extracted files to the repository root and replace the old versions.
+3. Commit the changes.
+4. Wait for GitHub Pages to publish.
+5. On Android, open the site in Google Chrome (not an in-app browser), refresh once, then press Install Investor Hub or use Chrome ⋮ > Install app.
+6. On Windows Edge, refresh with Ctrl+F5 and use Install Investor Hub.
 
+KEEP THESE TOGETHER IN THE REPOSITORY ROOT
+- index.html
+- manifest.webmanifest
+- service-worker.js
+- icons/ (containing icon-192.png and icon-512.png)
 
-## Learning academy and latest news (v4)
-- The Learning Centre now contains a 20-lesson progressive curriculum covering investing basics, financial statements, ratios, company analysis, valuation, bonds, gilt yields, macroeconomics, ETFs, dividends, technical analysis, behavioural finance and advanced accounting.
-- A new Latest News tab searches GDELT DOC 2.0 for recent coverage across UK economy, interest rates, bonds, shares, company earnings, commodities, geopolitics, funds and crypto.
-- News search requires an internet connection. It uses a free public API and no key; it may be rate-limited. Results are cached locally for five minutes to reduce repeat requests. Article links go to original publishers.
-- Topic tags are simple keyword labels, not an assessment of whether a story will move prices. The app does not automatically predict market impact or provide trading signals.
-- GDELT data attribution: https://www.gdeltproject.org/
-
-The Learning Centre also has a live reading-suggestions panel. It searches recent investing education and explainers online through GDELT, caches suggestions for 30 minutes, and falls back to the built-in lessons when offline.
+IMPORTANT
+- News and charts need internet access and can still be unavailable if GDELT or TradingView is blocked by the network or temporarily down.
+- If the GDELT JSONP request is blocked, the app tries GDELT's own HTML list inside the news panel; if that is blocked too, use the direct-open link shown.
+- Built-in learning lessons and local portfolio data remain stored in the browser on each device. The app does not sync data automatically between phone and computer. Export/import a backup to transfer it.
+- Some Android browsers install only a home-screen shortcut. For a full Android app-style installation, use Chrome on a device with Google Play Services or Samsung Internet on a Samsung phone.

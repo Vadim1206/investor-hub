@@ -4,22 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#101827">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="/investor-hub/icons/icon-192.png">
 <meta name="description" content="Personal investment research, market monitoring and learning hub">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icons/icon-192.png">
+<link rel="manifest" href="/investor-hub/manifest.webmanifest">
+<link rel="icon" type="image/png" href="/investor-hub/icons/icon-192.png">
 <title>Investor Hub</title>
 <style>
 :root{--bg:#0b1220;--panel:#121d2e;--panel2:#18263a;--text:#edf3fb;--muted:#9fb0c5;--line:#29394f;--accent:#70c5a1;--blue:#83b7f4;--red:#f28c8c}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer;border:1px solid var(--line);border-radius:10px;background:var(--panel2);color:var(--text);padding:10px 13px}button.primary{background:var(--accent);border-color:var(--accent);color:#092016;font-weight:700}input,select,textarea{width:100%;padding:11px;border-radius:9px;border:1px solid var(--line);background:#0d1726;color:var(--text)}textarea{min-height:90px}label{display:block;color:var(--muted);font-size:13px;margin:10px 0 5px}.app{max-width:1200px;margin:auto;padding:16px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 0 16px}.brand{font-size:22px;font-weight:800;letter-spacing:.2px}.brand span{color:var(--accent)}.sub{color:var(--muted);font-size:12px}.nav{display:flex;gap:7px;overflow:auto;padding:7px 0 14px;position:sticky;top:0;background:var(--bg);z-index:5}.nav button{white-space:nowrap}.nav button.active{background:var(--accent);color:#092016;border-color:var(--accent);font-weight:700}.view{display:none}.view.active{display:block}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:15px;margin-bottom:12px}.card h2,.card h3{margin:0 0 10px}.muted{color:var(--muted)}.big{font-size:25px;font-weight:800}.pill{display:inline-block;padding:3px 8px;border-radius:20px;background:#21354a;color:#c4d9ef;font-size:12px}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.row>*{flex:1}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:580px}th,td{text-align:left;padding:9px;border-bottom:1px solid var(--line);font-size:13px}th{color:var(--muted)}.term{padding:12px 0;border-bottom:1px solid var(--line)}.term:last-child{border:0}.term strong{color:var(--accent)}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:12px}.notice{background:#17283a;border-left:3px solid var(--blue);padding:11px;border-radius:8px;color:#d8e7f8;font-size:13px}.warning{border-left-color:#e4b56c}.small{font-size:12px;color:var(--muted)}.hidden{display:none!important}.chartbox{height:440px;overflow:hidden;border-radius:10px}.chartbox iframe{width:100%;height:100%;border:0}.result{font-weight:700;color:var(--accent)}a{color:var(--blue)}.footer{padding:25px 0;color:var(--muted);font-size:12px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer;border:1px solid var(--line);border-radius:10px;background:var(--panel2);color:var(--text);padding:10px 13px}button.primary{background:var(--accent);border-color:var(--accent);color:#092016;font-weight:700}input,select,textarea{width:100%;padding:11px;border-radius:9px;border:1px solid var(--line);background:#0d1726;color:var(--text)}textarea{min-height:90px}label{display:block;color:var(--muted);font-size:13px;margin:10px 0 5px}.app{max-width:1200px;margin:auto;padding:16px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 0 16px}.brand{font-size:22px;font-weight:800;letter-spacing:.2px}.brand span{color:var(--accent)}.sub{color:var(--muted);font-size:12px}.nav{display:flex;gap:7px;overflow:auto;padding:7px 0 14px;position:sticky;top:0;background:var(--bg);z-index:5}.nav button{white-space:nowrap}.nav button.active{background:var(--accent);color:#092016;border-color:var(--accent);font-weight:700}.view{display:none}.view.active{display:block}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:15px;margin-bottom:12px}.card h2,.card h3{margin:0 0 10px}.muted{color:var(--muted)}.big{font-size:25px;font-weight:800}.pill{display:inline-block;padding:3px 8px;border-radius:20px;background:#21354a;color:#c4d9ef;font-size:12px}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.row>*{flex:1}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:580px}th,td{text-align:left;padding:9px;border-bottom:1px solid var(--line);font-size:13px}th{color:var(--muted)}.term{padding:12px 0;border-bottom:1px solid var(--line)}.term:last-child{border:0}.term strong{color:var(--accent)}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:12px}.notice{background:#17283a;border-left:3px solid var(--blue);padding:11px;border-radius:8px;color:#d8e7f8;font-size:13px}.warning{border-left-color:#e4b56c}.small{font-size:12px;color:var(--muted)}.hidden{display:none!important}.chartbox{height:440px;overflow:hidden;border-radius:10px}.chartbox iframe{width:100%;height:100%;border:0}
+.chartbox .tradingview-widget-container{width:100%;height:100%}
+.chartbox .tradingview-widget-container__widget{width:100%;height:calc(100% - 28px)}
+.news-fallback{width:100%;height:560px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.news-fallback iframe{width:100%;height:100%;border:0;border-radius:10px}.result{font-weight:700;color:var(--accent)}a{color:var(--blue)}.footer{padding:25px 0;color:var(--muted);font-size:12px}
 @media(max-width:600px){.app{padding:11px}.brand{font-size:19px}.chartbox{height:360px}.nav{top:0}.big{font-size:22px}}
 </style>
 </head>
 <body>
 <div class="app">
-<header class="top"><div><div class="brand">INVESTOR <span>HUB</span></div><div class="sub">Research • Markets • Portfolio • Learning</div></div><div class="row" style="flex:0 1 auto"><button id="installBtn" class="primary hidden">Install app</button><button id="exportBtn">Export backup</button><button id="importBtn">Import backup</button><input id="importFile" type="file" accept="application/json" class="hidden"></div></header>
+<header class="top"><div><div class="brand">INVESTOR <span>HUB</span></div><div class="sub">Research • Markets • Portfolio • Learning</div></div><div class="row" style="flex:0 1 auto"><button id="installBtn" class="primary">Install Investor Hub</button><button id="exportBtn">Export backup</button><button id="importBtn">Import backup</button><input id="importFile" type="file" accept="application/json" class="hidden"></div></header>
 <nav class="nav" id="nav">
 <button class="active" data-view="dashboard">Dashboard</button><button data-view="markets">Markets</button><button data-view="ukdata">UK economy</button><button data-view="news">Latest news</button><button data-view="company">Company analysis</button><button data-view="portfolio">Portfolio</button><button data-view="dictionary">Dictionary</button><button data-view="search">Investor search</button><button data-view="learn">Learning centre</button>
 </nav>
+<div id="installHelp" class="notice" style="margin-bottom:12px">Install Investor Hub on your phone: use the Install button above, or in Chrome open the ⋮ menu and choose <b>Install app</b>. If only <b>Add to Home screen</b> appears, use that option.</div>
 
 <section id="dashboard" class="view active">
 <div class="notice warning">Free-data mode: prices and coverage depend on the external provider and exchange. Some share prices may be delayed. Always check the provider's timestamp before making a decision. This app does not execute trades.</div>
@@ -37,7 +46,7 @@
 <section id="markets" class="view">
 <div class="card"><h2>Market monitor</h2><p class="muted">TradingView chart widgets provide market charts. Availability, exchange coverage and delay vary. Change the symbol to a supported TradingView symbol.</p>
 <div class="row"><div><label>Market symbol</label><input id="symbol" value="NASDAQ:AAPL" placeholder="Example: LSE:HSBA, NASDAQ:AAPL, BINANCE:BTCUSDT"></div><div style="flex:0 0 auto;align-self:end"><button class="primary" id="loadChart">Load chart</button></div></div>
-<div class="chartbox" style="margin-top:12px"><iframe id="tvframe" title="Market chart" src="https://s.tradingview.com/widgetembed/?symbol=NASDAQ%3AAAPL&interval=D&hidesidetoolbar=0&symboledit=1&saveimage=0&toolbarbg=f1f3f6&theme=dark&style=1&timezone=Etc%2FUTC&withdateranges=1&hideideas=1& studies=[]&locale=en"></iframe></div>
+<div id="tvMarketContainer" class="chartbox" style="margin-top:12px"></div>
 </div>
 <div class="two"><div class="card"><h3>Free cryptocurrency prices</h3><p class="small">CoinGecko public endpoint. Subject to rate limits and availability.</p><button id="refreshCrypto" class="primary">Refresh crypto prices</button><div id="cryptoStatus" class="small" style="margin:8px 0">Not yet refreshed</div><div class="tablewrap"><table><thead><tr><th>Asset</th><th>Price (USD)</th><th>24h</th></tr></thead><tbody id="cryptoRows"><tr><td colspan="3">Press refresh to load prices.</td></tr></tbody></table></div></div>
 <div class="card"><h3>Useful market sources</h3><ul><li><a target="_blank" rel="noopener" href="https://www.bankofengland.co.uk/boeapps/database/">Bank of England database</a></li><li><a target="_blank" rel="noopener" href="https://www.dmo.gov.uk/">UK Debt Management Office</a></li><li><a target="_blank" rel="noopener" href="https://www.ons.gov.uk/">Office for National Statistics</a></li><li><a target="_blank" rel="noopener" href="https://www.tradingview.com/markets/">TradingView markets</a></li><li><a target="_blank" rel="noopener" href="https://www.londonstockexchange.com/">London Stock Exchange</a></li></ul></div></div>
@@ -54,7 +63,7 @@
 </div>
 <div class="card"><h3>UK government bond yields (gilts)</h3><p class="muted">Choose an individual maturity to see how its yield has moved over time. For the actual yield curve — comparing different maturities at one point in time — use the dedicated UK yield-curve chart below.</p>
 <div class="row"><div><label>Gilt maturity</label><select id="giltSymbol"><option value="TVC:GB02Y">2-year UK government bond yield (GB02Y)</option><option value="TVC:GB05Y">5-year UK government bond yield (GB05Y)</option><option value="TVC:GB10Y" selected>10-year UK government bond yield (GB10Y)</option><option value="TVC:GB30Y">30-year UK government bond yield (GB30Y)</option></select></div><div style="flex:0 0 auto;align-self:end"><button class="primary" id="loadGilt">Load maturity chart</button></div></div>
-<div class="chartbox" style="margin-top:12px"><iframe id="giltFrame" title="UK gilt yield history chart" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" src="https://www.tradingview.com/widgetembed/?symbol=TVC%3AGB10Y&interval=1D&hidesidetoolbar=0&symboledit=1&theme=dark&style=1&timezone=Etc%2FUTC&withdateranges=1&hideideas=1&locale=en"></iframe></div>
+<div id="giltChartContainer" class="chartbox" style="margin-top:12px"></div>
 <div class="notice" style="margin-top:10px">If the chart area remains blank, open the chart directly in TradingView. Some browser privacy settings or content blockers prevent embedded charts from loading.</div>
 <div class="actions"><a href="https://www.tradingview.com/markets/bonds/yield-curve-united-kingdom/" target="_blank" rel="noopener">Open full UK yield curve chart ↗</a><a href="https://www.tradingview.com/markets/bonds/prices-uk/" target="_blank" rel="noopener">View UK gilt yields and prices ↗</a><a href="https://www.bankofengland.co.uk/statistics/yield-curves" target="_blank" rel="noopener">Official Bank of England yield curves ↗</a><a href="https://www.dmo.gov.uk/" target="_blank" rel="noopener">UK Debt Management Office ↗</a></div>
 </div>
@@ -223,7 +232,7 @@ function renderHoldings(){$('positionCount').textContent=store.holdings.length;c
 window.deleteHolding=id=>{store.holdings=store.holdings.filter(x=>x.id!==id);persist()};
 function renderAll(){renderCompanies();renderHoldings()}
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-$('loadChart').onclick=()=>{let s=$('symbol').value.trim();if(!s)return;const url='https://s.tradingview.com/widgetembed/?symbol='+encodeURIComponent(s)+'&interval=D&hidesidetoolbar=0&symboledit=1&saveimage=0&theme=dark&style=1&timezone=Etc%2FUTC&withdateranges=1&hideideas=1&locale=en';$('tvframe').src=url};
+$('loadChart').onclick=()=>{let s=$('symbol').value.trim();if(!s)return;renderTradingViewChart('tvMarketContainer',s)};
 $('refreshCrypto').onclick=async()=>{const status=$('cryptoStatus');status.textContent='Loading…';try{const r=await fetch('https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,ripple,cardano&order=market_cap_desc&per_page=5&page=1&sparkline=false');if(!r.ok)throw new Error('Provider returned '+r.status);const data=await r.json();$('cryptoRows').innerHTML=data.map(c=>`<tr><td>${esc(c.name)} (${esc(c.symbol.toUpperCase())})</td><td>$${Number(c.current_price).toLocaleString('en-US')}</td><td style="color:${c.price_change_percentage_24h>=0?'#70c5a1':'#f28c8c'}">${Number(c.price_change_percentage_24h||0).toFixed(2)}%</td></tr>`).join('');status.textContent='Updated '+new Date().toLocaleString()+' • CoinGecko public API';}catch(e){status.textContent='Could not load prices: '+e.message+'. Try again later; free API rate limits may apply.'}};
 const terms=[
 ['Asset','Something with economic value that you own, such as shares, bonds, cash or property.'],
@@ -340,6 +349,62 @@ $('importBtn').onclick=()=>$('importFile').click();
 $('importFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const d=JSON.parse(await f.text());if(!Array.isArray(d.companies)||!Array.isArray(d.holdings))throw Error('Invalid backup');if(!confirm('Import and replace your saved companies and holdings?'))return;store.companies=d.companies;store.holdings=d.holdings;persist();alert('Backup imported.')}catch(err){alert('Could not import: '+err.message)}e.target.value=''};
 
 
+
+// GDELT DOC 2.0 supports JSONP. This avoids fetch/CORS failures on some mobile browsers.
+function gdeltJsonp(query,maxrecords,timespan){
+ return new Promise((resolve,reject)=>{
+  const callback='ihGdeltCallback'+Date.now()+Math.floor(Math.random()*100000);
+  const script=document.createElement('script');
+  let finished=false;
+  const timer=setTimeout(()=>finish(new Error('GDELT did not respond within 25 seconds.')),25000);
+  function finish(error,data){
+   if(finished)return;
+   finished=true;clearTimeout(timer);
+   try{delete window[callback]}catch(_){window[callback]=undefined}
+   script.remove();
+   if(error)reject(error);else resolve(data);
+  }
+  window[callback]=data=>finish(null,data);
+  script.onerror=()=>finish(new Error('The browser could not load GDELT. A network filter, content blocker or temporary provider outage may be responsible.'));
+  const params=new URLSearchParams({
+   query:query,mode:'ArtList',format:'JSONP',maxrecords:String(maxrecords),
+   timespan:timespan,sort:'DateDesc',callback:callback
+  });
+  script.src='https://api.gdeltproject.org/api/v2/doc/doc?'+params.toString();
+  script.async=true;
+  document.head.appendChild(script);
+ });
+}
+function showGdeltHtmlFallback(targetId,query,maxrecords,timespan){
+ const target=$(targetId);
+ const params=new URLSearchParams({query:query,mode:'ArtList',format:'HTML',maxrecords:String(maxrecords),timespan:timespan,sort:'DateDesc'});
+ const url='https://api.gdeltproject.org/api/v2/doc/doc?'+params.toString();
+ target.innerHTML='<div class="notice">The compact feed could not be loaded. Trying GDELT’s own embedded news list below. If it is blank, open the news search directly.</div>'+
+  '<div class="news-fallback" style="margin-top:10px"><iframe title="GDELT live news results" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="'+url.replace(/&/g,'&amp;')+'"></iframe></div>'+
+  '<p class="small"><a href="'+url.replace(/&/g,'&amp;')+'" target="_blank" rel="noopener">Open this live news search directly ↗</a></p>';
+}
+function renderTradingViewChart(containerId,symbol){
+ const host=$(containerId);if(!host)return;
+ host.innerHTML='';
+ const outer=document.createElement('div');outer.className='tradingview-widget-container';
+ const widget=document.createElement('div');widget.className='tradingview-widget-container__widget';
+ outer.appendChild(widget);
+ const attribution=document.createElement('div');attribution.className='tradingview-widget-copyright small';
+ attribution.innerHTML='<a href="https://www.tradingview.com/" target="_blank" rel="noopener">View chart on TradingView</a>';
+ outer.appendChild(attribution);
+ host.appendChild(outer);
+ const script=document.createElement('script');
+ script.type='text/javascript';script.async=true;
+ script.src='https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js';
+ script.text=JSON.stringify({
+  autosize:true,symbol:symbol,interval:'D',timezone:'Etc/UTC',theme:'dark',
+  style:'1',locale:'en',allow_symbol_change:true,calendar:false,
+  support_host:'https://www.tradingview.com'
+ });
+ script.onerror=()=>{widget.innerHTML='<div class="notice">TradingView could not load inside this page. <a href="https://www.tradingview.com/chart/?symbol='+encodeURIComponent(symbol)+'" target="_blank" rel="noopener">Open '+esc(symbol)+' chart directly ↗</a></div>'};
+ outer.appendChild(script);
+}
+
 // Recent economy and investment news via GDELT DOC 2.0 (free, no API key).
 // Results are cached locally to reduce requests; refresh manually no more often than every 5 seconds.
 const NEWS_CACHE_KEY='ih_news_cache_v1';
@@ -393,11 +458,7 @@ $('refreshNews').onclick=async()=>{
  status.textContent='Searching recent news…';
  $('refreshNews').disabled=true;
  try{
-  const url='https://api.gdeltproject.org/api/v2/doc/doc?query='+encodeURIComponent(query)+'&mode=ArtList&format=json&maxrecords=25&timespan=7d&sort=DateDesc';
-  const response=await fetch(url,{headers:{'Accept':'application/json'}});
-  if(response.status===429)throw new Error('News provider rate limit reached. Wait at least 5 seconds before trying again.');
-  if(!response.ok)throw new Error('News provider returned HTTP '+response.status);
-  const data=await response.json();
+  const data=await gdeltJsonp(query,25,'7d');
   const articles=data.articles||[];
   if(!articles.length)throw new Error('No matching articles were returned. Try another topic.');
   cache[cacheKey]={savedAt:Date.now(),articles};
@@ -405,8 +466,8 @@ $('refreshNews').onclick=async()=>{
   renderNewsArticles(articles);
   status.textContent='Found '+articles.length+' articles from the last 7 days. Retrieved '+new Date().toLocaleString()+'. Source: GDELT Project.';
  }catch(e){
-  status.textContent='Could not load news: '+e.message+'. Check your internet connection or try again later.';
-  $('newsResults').innerHTML='<div class="notice">You can still open the official news sources below, or try the refresh button later.</div>';
+  status.textContent='The compact news feed could not connect: '+e.message+' Trying GDELT’s embedded news list.';
+  showGdeltHtmlFallback('newsResults',query,25,'7d');
  }finally{$('refreshNews').disabled=false}
 };
 $('clearNews').onclick=()=>{$('newsResults').innerHTML='';$('newsStatus').textContent='Results cleared.'};
@@ -423,16 +484,12 @@ $('refreshLearning').onclick=async()=>{
  status.textContent='Searching for new learning articles…';$('refreshLearning').disabled=true;
  try{
   const q='("investor education" OR "financial literacy" OR "how to invest" OR "company valuation" OR "bond investing" OR "ETF investing" OR "financial statements" OR "personal finance education")';
-  const u='https://api.gdeltproject.org/api/v2/doc/doc?query='+encodeURIComponent(q)+'&mode=ArtList&format=json&maxrecords=15&timespan=30d&sort=DateDesc';
-  const r=await fetch(u,{headers:{'Accept':'application/json'}});
-  if(r.status===429)throw new Error('News service rate limit. Wait at least 5 seconds and try again.');
-  if(!r.ok)throw new Error('Provider returned HTTP '+r.status);
-  const d=await r.json(),articles=d.articles||[];
+  const d=await gdeltJsonp(q,15,'30d'),articles=d.articles||[];
   if(!articles.length)throw new Error('No learning articles were found. Try again later.');
   localStorage.setItem(key,JSON.stringify({savedAt:Date.now(),articles}));
   $('learningNewsResults').innerHTML=articles.map(a=>`<div class="term"><strong>${esc(a.title||'Untitled')}</strong><div class="small">${esc(a.domain||'Publisher')} · ${esc(a.seendate||'Date unavailable')}</div><a href="${esc(a.url||'#')}" target="_blank" rel="noopener">Read article ↗</a></div>`).join('');
   status.textContent='Found '+articles.length+' recent reading suggestions. Retrieved '+new Date().toLocaleString()+'. Source: GDELT Project.';
- }catch(e){status.textContent='Could not refresh learning articles: '+e.message+'. The built-in lessons remain available offline.';$('learningNewsResults').innerHTML=''}
+ }catch(e){status.textContent='The compact learning feed could not connect: '+e.message+' Trying GDELT’s embedded reading list.';showGdeltHtmlFallback('learningNewsResults',q,15,'30d')}
  finally{$('refreshLearning').disabled=false}
 };
 
@@ -460,7 +517,7 @@ $('refreshCPI').onclick=async()=>{
 };
 $('loadGilt').onclick=()=>{
  const s=$('giltSymbol').value;
- $('giltFrame').src='https://www.tradingview.com/widgetembed/?symbol='+encodeURIComponent(s)+'&interval=1D&hidesidetoolbar=0&symboledit=1&theme=dark&style=1&timezone=Etc%2FUTC&withdateranges=1&hideideas=1&locale=en';
+ renderTradingViewChart('giltChartContainer',s);
 };
 // Selfside experimental API: fetch period list, then a selected historical statement.
 let availablePeriods=[];
@@ -499,8 +556,33 @@ $('fetchStatement').onclick=async()=>{
  }catch(e){$('apiStatus').textContent='Could not retrieve statement: '+e.message+'. Try another period or verify the ticker/token.'}
 };
 
-let deferredPrompt;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;$('installBtn').classList.remove('hidden')});$('installBtn').onclick=async()=>{if(deferredPrompt){deferredPrompt.prompt();deferredPrompt=null}else alert('Use your browser menu and choose Install app or Add to Home Screen.')};
-if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(()=>{}));
+let deferredPrompt=null;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;$('installBtn').textContent='Install Investor Hub';});
+window.addEventListener('appinstalled',()=>{$('installBtn').textContent='Investor Hub installed';$('installHelp').textContent='Investor Hub has been installed on this device.';deferredPrompt=null;});
+$('installBtn').onclick=async()=>{
+ if(deferredPrompt){
+  deferredPrompt.prompt();
+  const choice=await deferredPrompt.userChoice;
+  $('installHelp').textContent=choice&&choice.outcome==='accepted'?'Installation started. Look for Investor Hub on your home screen.':'Installation was not completed. You can still use your browser menu to install it.';
+  deferredPrompt=null;return;
+ }
+ const ua=navigator.userAgent||'';
+ if(/iPhone|iPad|iPod/i.test(ua)){
+  alert('On iPhone or iPad: open this site in Safari, tap Share, then choose Add to Home Screen.');
+ }else if(/Android/i.test(ua)){
+  alert('On Android: open this exact site in Google Chrome, tap ⋮ (top right), then choose Install app. If you only see Add to Home screen, choose it. If neither appears, reload this page once and try again.');
+ }else{
+  alert('Open the browser menu and choose Install Investor Hub or Install this site as an app.');
+ }
+};
+if('serviceWorker'in navigator)window.addEventListener('load',()=>{
+ navigator.serviceWorker.register('/investor-hub/service-worker.js',{scope:'/investor-hub/'}).then(reg=>{
+  if(reg.waiting)reg.waiting.postMessage({type:'SKIP_WAITING'});
+ }).catch(err=>{console.warn('Service worker registration failed:',err);$('installHelp').textContent='Offline installation support could not register. Check that service-worker.js is available at /investor-hub/service-worker.js.';});
+});
+// Load default charts using TradingView's documented Advanced Chart embed.
+renderTradingViewChart('tvMarketContainer','NASDAQ:AAPL');
+renderTradingViewChart('giltChartContainer','TVC:GB10Y');
 renderAll();renderTerms();
 </script>
 </body></html>
